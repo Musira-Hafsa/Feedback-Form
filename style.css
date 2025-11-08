@@ -1,0 +1,132 @@
+/* 🌿 Feedback Form Styling */
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+  background: url("How to Make Your Cake Business Stand Out Online.png") no-repeat center center/cover;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  backdrop-filter: blur(3px);
+}
+
+/* 🌸 Form Container */
+form {
+  background: rgba(255, 255, 255, 0.85);
+  padding: 30px 40px;
+  border-radius: 15px;
+  box-shadow: 0 4px 25px rgba(0, 0, 0, 0.2);
+  max-width: 450px;
+  width: 90%;
+  text-align: center;
+}
+
+/* ✨ Heading */
+form h2 {
+  color: #3e4a3d;
+  margin-bottom: 20px;
+  font-size: 1.6rem;
+}
+
+/* 🌼 Labels and Inputs */
+label {
+  display: block;
+  text-align: left;
+  margin-top: 10px;
+  color: #3d3d3d;
+  font-weight: 500;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 5px;
+  border: 1px solid #b2b2b2;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  font-size: 15px;
+  background: rgba(255, 255, 255, 0.7);
+}
+
+textarea {
+  resize: none;
+  height: 80px;
+}
+/* Gender and Return radio sections */
+.radio-group {
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.radio-group label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.95rem;
+  color: #3e4b3e;
+}
+
+/* Custom radio button */
+input[type="radio"] {
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  border: 2px solid #6b7b6b;
+  border-radius: 50%;
+  outline: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  position: relative;
+}
+
+input[type="radio"]:checked {
+  background-color: #6b7b6b;
+  box-shadow: 0 0 0 3px rgba(107, 123, 107, 0.2);
+}
+
+/* ☁️ Buttons */
+button {
+  background: #6b8e68;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 15px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+button:hover {
+  background: #567256;
+  transform: scale(1.03);
+}
+
+/* 💬 Show Data Section */
+.output {
+  background: rgba(255, 255, 255, 0.9);
+  padding: 20px;
+  border-radius: 10px;
+  margin-top: 20px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.15);
+  color: #333;
+}
+
+.hidden {
+  display: none;
+}
+
+/* 📱 Responsive Design */
+@media (max-width: 600px) {
+  form {
+    padding: 20px;
+  }
+  form h2 {
+    font-size: 1.4rem;
+  }
+}

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="./feedback.png" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+    <title>Feedback Form</title>
+</head>
+<body>
+    <div>
+     <form id="form">
+        <h2>We appreciate your feedback!</h2>
+        <label for="name">Name:</label>
+        <input type="text"  id="name" placeholder="enter your name">
+
+        <label for="fname">Father Name:</label>
+        <input type="text" id="fname" placeholder="enter your father name">
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" placeholder="enter your email">
+
+        <div class="radio-group">
+         <label><input type="radio" name="gender" value="male"> Male</label>
+          <label><input type="radio" name="gender" value="female"> Female</label>
+        </div>
+
+        <label for="date-time">Date-Time:</label>
+        <input type="datetime-local" id="date">
+
+        <label for="rating">Rating:</label>
+        <select  id="rating">
+         <option value="" disabled selected>Rate Our service</option>
+        <option value="1">Poor</option>
+        <option value="2">Fair</option>
+        <option value="3">Good</option>
+        <option value="4">Very Good</option>
+        <option value="5">Exellent</option>
+        </select>
+
+        <label for="experience">Overall Experience:</label>
+        <textarea id="experience" placeholder="Describe your overall experience during your visit"></textarea>
+
+        <label for="return">Will you return?</label>
+        <div class="radio-group">
+             <label><input type="radio" name="return" value="yes"> Yes</label>
+             <label><input type="radio" name="return" value="no"> No</label>
+        </div>
+
+        <button type="submit" id="Submit">Submit</button>
+        <button type="button" id="showBtn" class="show-btn">Show Data</button>
+     </form>
+
+  <div id="output" class="output hidden"></div>
+</div>
+     <script src="https://cdn.jsdelivr.net/npm/sweetalert@2.1.2/dist/sweetalert.min.js"></script>
+     <script src="script.js" type="module"></script>
+</body>
+</html>
